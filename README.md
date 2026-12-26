@@ -1,4 +1,7 @@
-<img src="terminal.svg" width="640" alt="Terminal: CachyOS, Hyprland, fish, Quickshell, QML, Slint, Rust, Lua, Bash. I use CachyOS and end up building whatever I find missing in Linux. When something doesn't feel efficient enough, I build a better version, just because it's fun." />
+I use CachyOS and end up building whatever I find missing in Linux.
+When something doesn't feel efficient enough, I build a better version, just because it's fun.
+
+<img src="terminal.svg" width="640" alt="Terminal: CachyOS, Hyprland, fish, Quickshell, QML, Slint, Rust, Lua, Bash. If a tool gets in my way, I write a better one. Mostly because it's fun." />
 
 <p>
   <img src="https://skillicons.dev/icons?i=linux,arch,rust,qt,lua,bash" alt="Linux, Arch, Rust, Qt, Lua, Bash" />
