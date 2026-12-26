@@ -17,6 +17,15 @@ When something doesn't feel efficient enough, I build a better version, just bec
   <a href="https://github.com/LinCastr/sketchup-linux"><img src="icons/sketchup-linux.svg" width="64" height="64" alt="sketchup-linux" title="sketchup-linux" /></a>
 </p>
 
+## Organizations
+
+<table>
+  <tr>
+    <td><a href="https://github.com/LinCastr"><img src="icons/lincastr.png" width="60" alt="LinCastr" /></a></td>
+    <td><a href="https://github.com/LinCastr"><b>LinCastr</b></a> — <em>Maintainer</em><br />We bring software to Linux: native open-source tools and ports for the apps people rely on every day.</td>
+  </tr>
+</table>
+
 ## Featured Projects
 
 <table>
