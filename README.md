@@ -29,8 +29,8 @@ When something doesn't feel efficient enough, I build a better version, just bec
 ## My Team
 
 <p>
-  <a href="https://github.com/Valcones47"><img src="icons/team-vitor.png" width="64" height="64" alt="Vitor Gabriel de Oliveira" title="Vitor Gabriel de Oliveira" /></a>
-  <a href="https://github.com/guilhermegonwiemes"><img src="icons/team-guilherme.png" width="64" height="64" alt="Guilherme Gon Wiemes" title="Guilherme Gon Wiemes" /></a>
+  <a href="https://github.com/Valcones47"><img src="icons/vitor-v2.png" width="64" height="64" alt="Vitor Gabriel de Oliveira" title="Vitor Gabriel de Oliveira" /></a>
+  <a href="https://github.com/guilhermegonwiemes"><img src="icons/guilherme-v2.png" width="64" height="64" alt="Guilherme Gon Wiemes" title="Guilherme Gon Wiemes" /></a>
   <a href="https://github.com/DaviPohl"><img src="icons/team-davi.png" width="64" height="64" alt="DaviPohl" title="DaviPohl" /></a>
 </p>
 
