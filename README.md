@@ -22,7 +22,7 @@ When something doesn't feel efficient enough, I build a better version, just bec
 <table>
   <tr>
     <td><a href="https://github.com/LinCastr"><img src="icons/lincastr.png" width="60" alt="LinCastr" /></a></td>
-    <td><a href="https://github.com/LinCastr"><b>LinCastr</b></a> — <em>Founder</em><br />We bring software to Linux: native open-source tools and ports for the apps people rely on every day.</td>
+    <td><a href="https://github.com/LinCastr"><b>LinCastr</b></a> — <em>Founder</em><br />Three friends making Linux apps for the things we wished already existed.</td>
   </tr>
 </table>
 
