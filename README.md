@@ -11,7 +11,7 @@ When something doesn't feel efficient enough, I build a better version, just bec
 
 <p>
   <a href="https://github.com/LinCastr/linmin-vpn"><img src="icons/linmin-vpn.svg" width="64" height="64" alt="linmin-vpn" title="linmin-vpn" /></a>
-  <a href="https://github.com/LinCastr/lincast-mods"><img src="icons/lincastr-mods.svg" width="64" height="64" alt="lincastr-mods" title="lincastr-mods" /></a>
+  <a href="https://github.com/LinCastr/lin-mods"><img src="icons/lincastr-mods.svg" width="64" height="64" alt="lin-mods" title="lin-mods" /></a>
   <a href="https://github.com/LinCastr/linblox-studio"><img src="icons/linblox-studio.svg" width="64" height="64" alt="linblox-studio" title="linblox-studio" /></a>
   <a href="https://github.com/LinCastr/lindesk"><img src="icons/lindesk.png" width="64" height="64" alt="lindesk" title="lindesk" /></a>
   <a href="https://github.com/LinCastr/sketchup-linux"><img src="icons/sketchup-linux.svg" width="64" height="64" alt="sketchup-linux" title="sketchup-linux" /></a>
@@ -19,10 +19,13 @@ When something doesn't feel efficient enough, I build a better version, just bec
 
 ## Featured Projects
 
-### [linmin-vpn](https://github.com/LinCastr/linmin-vpn)
-
-Native Linux front end for Radmin VPN: tray, no terminal, no sudo prompts. Rust + Slint.
-
-### [sketchup-linux](https://github.com/LinCastr/sketchup-linux)
-
-Install SketchUp 2027 and LayOut on Linux with Wine, from Trimble's official installer (unofficial, experimental).
+<table>
+  <tr>
+    <td><img src="icons/linmin-vpn.svg" width="48" alt="" /></td>
+    <td><a href="https://github.com/LinCastr/linmin-vpn"><b>linmin-vpn</b></a><br />Native Linux front end for Radmin VPN — system tray, no terminal, no sudo prompts. Built with Rust + Slint.</td>
+  </tr>
+  <tr>
+    <td><img src="icons/sketchup-linux.svg" width="48" alt="" /></td>
+    <td><a href="https://github.com/LinCastr/sketchup-linux"><b>sketchup-linux</b></a><br />Install SketchUp 2027 and LayOut on Linux with Wine, from Trimble's official installer (unofficial, experimental).</td>
+  </tr>
+</table>
