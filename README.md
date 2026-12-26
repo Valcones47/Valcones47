@@ -30,6 +30,7 @@ When something doesn't feel efficient enough, I build a better version, just bec
 
 <p>
   <a href="https://github.com/guilhermegonwiemes"><img src="https://github.com/guilhermegonwiemes.png?size=128" width="64" height="64" alt="Guilherme Gon Wiemes" title="Guilherme Gon Wiemes" /></a>
+  <a href="https://github.com/DaviPohl"><img src="https://github.com/DaviPohl.png?size=128" width="64" height="64" alt="DaviPohl" title="DaviPohl" /></a>
 </p>
 
 ## Featured Projects
