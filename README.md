@@ -28,4 +28,12 @@ When something doesn't feel efficient enough, I build a better version, just bec
     <td><img src="icons/sketchup-linux.svg" width="48" alt="" /></td>
     <td><a href="https://github.com/LinCastr/sketchup-linux"><b>sketchup-linux</b></a><br />Install SketchUp 2027 and LayOut on Linux with Wine, from Trimble's official installer (unofficial, experimental).</td>
   </tr>
+  <tr>
+    <td><img src="icons/linblox-studio.svg" width="48" alt="" /></td>
+    <td><a href="https://github.com/LinCastr/linblox-studio"><b>linblox-studio</b></a><br />Roblox Studio on Linux — compatibility bootstrapper, Wine/DXVK manager, AppImage, and AI game studio.</td>
+  </tr>
+  <tr>
+    <td><img src="icons/hollow-wired.png" width="48" alt="" /></td>
+    <td><a href="https://github.com/LinCastr/hollow-wired"><b>hollow-wired</b></a><br />Hyprland desktop shell powered by Quickshell, with dynamic Material You theming and hybrid GPU orchestration.</td>
+  </tr>
 </table>
