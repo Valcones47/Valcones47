@@ -26,6 +26,12 @@ When something doesn't feel efficient enough, I build a better version, just bec
   </tr>
 </table>
 
+## My teammates
+
+<p>
+  <a href="https://github.com/guilhermegonwiemes"><img src="https://github.com/guilhermegonwiemes.png?size=128" width="64" height="64" alt="Guilherme Gon Wiemes" title="Guilherme Gon Wiemes" /></a>
+</p>
+
 ## Featured Projects
 
 <table>
