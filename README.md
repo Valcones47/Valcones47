@@ -22,7 +22,7 @@ When something doesn't feel efficient enough, I build a better version, just bec
 <table>
   <tr>
     <td><a href="https://github.com/LinCastr"><img src="icons/lincastr.png" width="60" alt="LinCastr" /></a></td>
-    <td><a href="https://github.com/LinCastr"><b>LinCastr</b></a> — <em>Founder</em><br />Three friends making Linux apps for the things we wished already existed.</td>
+    <td><a href="https://github.com/LinCastr"><b>LinCastr</b></a> — <em>Co-Founder</em><br />Three friends making Linux apps for the things we wished already existed.</td>
   </tr>
 </table>
 
@@ -30,7 +30,7 @@ When something doesn't feel efficient enough, I build a better version, just bec
 
 <p>
   <a href="https://github.com/Valcones47"><img src="icons/avatar-Valcones47.png" width="110" height="110" alt="Vitor Gabriel de Oliveira" title="Vitor Gabriel de Oliveira" /></a>
-  <a href="https://github.com/guilhermegonwiemes"><img src="icons/avatar-guilhermegonwiemes.png" width="110" height="110" alt="Guilherme Gon Wiemes" title="Guilherme Gon Wiemes" /></a>
+  <a href="https://github.com/guilhermegonwiemes"><img src="icons/avatar-guilhermegonwiemes-v2.png" width="110" height="110" alt="Guilherme Gon Wiemes" title="Guilherme Gon Wiemes" /></a>
   <a href="https://github.com/DaviPohl"><img src="icons/avatar-DaviPohl.png" width="110" height="110" alt="DaviPohl" title="DaviPohl" /></a>
 </p>
 
